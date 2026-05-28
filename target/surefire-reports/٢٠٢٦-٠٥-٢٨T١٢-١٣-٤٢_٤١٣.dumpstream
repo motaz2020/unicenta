@@ -1,0 +1,5 @@
+# Created at ٢٠٢٦-٠٥-٢٨T١٢:١٣:٤٣.٠٧٧
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Linux\ERP\POS\unicenta-opos-5.0\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

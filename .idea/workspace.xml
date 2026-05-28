@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c4cd3409-30d0-4941-8e25-9ca3eed9a7e2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../../../Embedded/ITI SV/GP_4M_Branch_Intake3_AutoSense-main/01_FOTA/02_GUI_Tool_For_Update/.idea/GUI.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../../Git-Hub-Projects/GP_4M_Branch_Intake3_AutoSense-main/01_FOTA/02_GUI_Tool_For_Update/.idea/GUI.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="3472" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../../" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.0305222029050394E-18" />
+      <entry key="MS500" value="4.814239401678854E-4" />
+      <entry key="S2" value="0.3097833955055029" />
+      <entry key="S5" value="1.3648349552906505" />
+      <entry key="S10" value="2.314376884852322" />
+      <entry key="S30" value="3.3259534692178603" />
+      <entry key="S60" value="3.6464539383723307" />
+      <entry key="M2" value="3.818880004962282" />
+      <entry key="M5" value="3.9264796891415252" />
+      <entry key="M10" value="3.963058646590543" />
+      <entry key="M15" value="3.9753319790501775" />
+      <entry key="M30" value="3.9876457168630433" />
+      <entry key="H1" value="3.993817781498171" />
+      <entry key="H2" value="3.9969076204180443" />
+      <entry key="H4" value="3.9984534924889408" />
+      <entry key="D1" value="3.999742204608707" />
+      <entry key="W1" value="3.9999631710058403" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0" />
+      <entry key="H2" value="1.0" />
+      <entry key="H4" value="1.0" />
+      <entry key="D1" value="1.0" />
+      <entry key="W1" value="1.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3114006755312657E-15" />
+      <entry key="MS500" value="0.0015344479596209508" />
+      <entry key="S2" value="0.4887407480764163" />
+      <entry key="S5" value="1.8650766989947039" />
+      <entry key="S10" value="3.020650946059511" />
+      <entry key="S30" value="4.216127944865423" />
+      <entry key="S60" value="4.58988734918399" />
+      <entry key="M2" value="4.790169647364914" />
+      <entry key="M5" value="4.914891249553983" />
+      <entry key="M10" value="4.957246891339278" />
+      <entry key="M15" value="4.971453567376316" />
+      <entry key="M30" value="4.985704554079353" />
+      <entry key="H1" value="4.9928467103324845" />
+      <entry key="H2" value="4.996421962324521" />
+      <entry key="H4" value="4.998210632806103" />
+      <entry key="D1" value="4.999701723739176" />
+      <entry key="W1" value="4.999957387920247" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3ELYc1gXf9mQMsIvG7OrrK2pmBG" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven.unicentaopos [clean].executor": "Run",
+    "Maven.unicentaopos [package].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Linux/ERP/POS/unicenta-opos-5.0",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c4cd3409-30d0-4941-8e25-9ca3eed9a7e2" name="Changes" comment="" />
+      <created>1779959392415</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779959392415</updated>
+      <workItem from="1779959393839" duration="1256000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
